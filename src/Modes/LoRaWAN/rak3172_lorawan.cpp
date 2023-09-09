@@ -327,7 +327,7 @@ bool RAK3172_LoRaWAN_isJoined(RAK3172_t& p_Device, bool Refresh)
 
 RAK3172_Error_t RAK3172_LoRaWAN_Transmit(RAK3172_t& p_Device, uint8_t Port, const uint8_t* const p_Buffer, uint16_t Length, uint8_t Retries)
 {
-    return RAK3172_LoRaWAN_Transmit(p_Device, Port, p_Buffer, Length, Retries);
+    return RAK3172_LoRaWAN_Transmit(p_Device, Port, p_Buffer, Length, Retries, false, NULL);
 }
 
 RAK3172_Error_t RAK3172_LoRaWAN_Transmit(RAK3172_t& p_Device, uint8_t Port, const void* const p_Buffer, uint16_t Length, uint8_t Retries, bool Confirmed, RAK3172_Wait_t Wait)
